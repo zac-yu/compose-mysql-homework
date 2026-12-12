@@ -39,7 +39,7 @@ jobs:
         run: docker compose up -d --build --wait
       - name: Test API health
         run: |
-          curl -f http://localhost:8000/api/health
+          curl -f http://localhost:8080/api/health
       - name: Cleanup
         if: always()
         run: docker compose down --volumes
